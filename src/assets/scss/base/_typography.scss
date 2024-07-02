@@ -1,0 +1,57 @@
+/*TYPOGRAPHY*/
+body {
+    font-family: $font-heading;
+    font-size: 14px;
+    line-height: 18px;
+    font-style: normal;
+    font-weight: 500;
+    position: relative;
+}
+
+.text-fill-wrap {
+    position: relative;
+    width: max-content;
+    margin: 0 auto;
+}
+
+.concat {
+    display: flex;
+}
+
+.text-fill {
+    position: relative;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.6);
+    text-align: center;
+    color: transparent;
+}
+.text-fill::before {
+    content: attr(data-text);
+    position: absolute;
+    color: rgba(255, 255, 255, 0.4);
+    overflow: hidden;
+    width: 0%;
+    transition: 1s;
+    animation: fill 2s cubic-bezier(0.6, 0, 0.4, 1) forwards;
+    animation-delay: 2s;
+}
+
+@keyframes fill {
+    0% {
+        width: 0%;
+    }
+
+    100% {
+        width: 100%;
+    }
+}
+
+.text-bg-img {
+    background: url("/page/homepage3/text-bg.png") top center;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: cover;
+}
+
+.text-opacity span {
+	opacity: 0.2;
+}

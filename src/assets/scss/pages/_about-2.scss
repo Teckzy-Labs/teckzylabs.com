@@ -1,0 +1,61 @@
+.banner-about-2 {
+    padding: 220px 0px 160px 0px;
+    position: relative;
+    .container {
+        position: relative;
+        z-index: 2;
+    }
+    .box-image-banner-about {
+        position: relative;
+        img {
+            position: relative;
+            z-index: 3;
+        }
+    }
+}
+.banner-text-under {
+    font-size: 220px;
+    line-height: 170px;
+    color: $color-light-200;
+    font-weight: bold;
+    font-family: $font-heading;
+    text-transform: uppercase;
+    position: absolute;
+    bottom: 210px;
+    left: -70px;
+    z-index: 1;
+    white-space: nowrap;
+    right: 0px;
+}
+.banner-line-about {
+    height: 136px;
+    width: 239px;
+    position: absolute;
+    bottom: 260px;
+    left: -170px;
+    background: url(../../imgs/page/about-2/banner-line.png) no-repeat center;
+    z-index: 2;
+}
+.box-button-my-keys {
+    position: relative;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    .box-circle-customer .box-circle {
+        top: -50px;
+        right: 0px;
+    }
+}
+.detail-text {
+    p {
+        margin-bottom: 40px;
+        font-size: 36px;
+        line-height: 48px;
+    }
+}
+.box-detail-content {
+    padding: 190px 0px;
+}
+.box-projects-3 {
+    padding-bottom: 100px;
+}

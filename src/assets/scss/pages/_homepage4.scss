@@ -1,0 +1,61 @@
+.banner-homepage4 {
+    height: 1100px;
+    position: relative;
+    .banner-icon-1 {
+        position: absolute;
+        bottom: 15%;
+        left: 80px;
+        background: url(../../imgs/page/homepage4/snow.svg) no-repeat center;
+        height: 163px;
+        width: 163px;
+        background-size: contain;
+        z-index: 3;
+    }
+    .banner-icon-2 {
+        position: absolute;
+        top: 24%;
+        right: 80px;
+        background: url(../../imgs/page/homepage4/icon.svg) no-repeat center;
+        height: 135px;
+        width: 135px;
+        background-size: contain;
+        z-index: 3;
+    }
+}
+.banner-mode-4 {
+    background-image: url(../../imgs/page/homepage4/banner.png);
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.banner-homepage4 {
+    padding: 300px 0px 285px 0px;
+    .box-get-quote {
+        padding-right: 40px;
+    }
+}
+.block-logos-4 {
+    padding: 84px 0px;
+    border-bottom: 1px solid $color-light-200;
+    margin-bottom: 0px;
+}
+.block-section-2 {
+    padding: 140px 0px 0px 0px;
+}
+.head-recent-work {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 65px;
+}
+.bdrd-120 {
+    border-radius: 120px;
+    overflow: hidden;
+}
+.bdrd-left-120 {
+    border-radius: 120px 0 0 120px;
+}
+.block-recent-work-4 {
+    background-image: none;
+    padding: 80px 0px 0px 0px;
+}

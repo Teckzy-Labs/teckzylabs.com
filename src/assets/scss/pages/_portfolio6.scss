@@ -1,0 +1,27 @@
+.mw-1037 {
+    max-width: 1037px;
+    margin: 23px auto 115px auto;
+}
+.card-design {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px;
+    border-radius: 80px;
+    background-image: url(../../imgs/page/portfolio5/bg-design.png);
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    .card-design-right {
+        min-width: 321px;
+        a {
+            margin-right: 0px !important;
+        }
+        .box-get-quote {
+            padding-right: 30px;
+        }
+    }
+    .card-design-left {
+        position: relative;
+    }
+}

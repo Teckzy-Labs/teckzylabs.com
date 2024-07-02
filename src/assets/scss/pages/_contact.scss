@@ -1,0 +1,19 @@
+.block-contact {
+    padding: 190px 0px 0px 0px;
+}
+.block-map {
+    margin-top: 130px;
+    iframe {
+        height: 462px;
+        width: 100%;
+    }
+}
+.box-play-contact {
+    padding-bottom: 115px;
+    border-bottom: 1px solid $color-light-200;
+    .btn-play-2 {
+        background: url(../../imgs/page/contact/play.svg) no-repeat left center;
+        padding: 35px 0px 35px 110px;
+        color: $color-light-900;
+    }
+}

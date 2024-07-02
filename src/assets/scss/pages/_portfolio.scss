@@ -1,0 +1,123 @@
+.section-banner-portfolio-detail {
+    .banner-general {
+        padding: 80px 0px 90px 0px;
+    }
+}
+.banner-portfolio {
+    padding: 150px 0px 0px 0px;
+    position: relative;
+    .container {
+        position: relative;
+    }
+    .box-circle {
+        top: auto;
+        bottom: -100px;
+        right: 0px;
+        box-shadow: $box-shadow-3;
+        z-index: 123;
+    }
+}
+.box-text-portfolio {
+    position: relative;
+    top: -120px;
+    z-index: 4;
+    text-align: center;
+}
+.box-featured-projects {
+    position: relative;
+    a {
+        text-decoration: none;
+    }
+    .swiper-slide {
+        position: relative;
+        .box-info-slide {
+            position: absolute;
+            bottom: 80px;
+            left: 0px;
+            z-index: 4;
+            background-color: $color-light-0;
+            border-radius: 30px;
+            padding: 40px;
+            max-width: 792px;
+        }
+    }
+}
+.slide-container {
+    max-width: 1570px;
+    margin: auto;
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    top: 0px;
+    bottom: 0px;
+    z-index: 2;
+}
+.box-button-slider-ontop {
+    bottom: 90px;
+    max-width: 1570px;
+    left: 0px;
+    margin: auto;
+}
+.box-list-portfolios {
+    position: relative;
+    padding: 85px 0px;
+}
+.item-portfolio {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 120px;
+    background-color: $background-bg-10;
+    margin-bottom: 48px;
+    .portfolio-image {
+        width: 50%;
+        img {
+            width: 100%;
+            border-radius: 120px;
+        }
+    }
+    .portfolio-info {
+        width: 50%;
+        padding-left: 60px;
+        padding-right: 60px;
+        .portfolio-title {
+            margin-bottom: 10px;
+        }
+        .portfolio-cat {
+            margin-bottom: 60px;
+        }
+        .portfolio-desc {
+                margin-bottom: 110px;
+        }
+        .portfolio-link {
+            a {
+                text-decoration: none;
+            }
+        }
+    }
+}
+.block-portfolio-list {
+    padding-top: 104px;
+}
+.box-quote-portfolio {
+    margin-bottom: 108px;
+    margin-top: 108px;
+    .box-quote-inner {
+        max-width: 1321px;
+        margin: auto;
+        .quote-content {
+            padding: 0px 0px 0px 106px;
+            background: url(../../imgs/page/portfolio/quote.svg) no-repeat top left;
+            p {
+                margin-bottom: 48px;
+            }
+            .box-author img {
+                max-width: 80px;
+                height: 80px;
+                width: 80px;
+                margin-right: 12px;
+            }
+        }
+    }
+}

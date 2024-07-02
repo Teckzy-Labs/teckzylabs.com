@@ -1,0 +1,106 @@
+.banner-about-1 {
+    position: relative;
+    .box-about-banner {
+        margin-top: 80px;
+        padding: 100px 0px;
+    }
+}
+.bg-dark-900 {
+    background-color: $color-light-900;
+}
+.section-banner-about {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    background-color: $color-light-900;
+}
+.top-head-border {
+    padding: 0px 0px 40px 0px;
+    border-bottom: 1px solid $color-light-900;
+    margin-bottom: 35px;
+}
+.font-normal {
+    font-weight: 400;
+}
+.box-image-banner-about {
+    img {
+        border-radius: 165px;
+        max-width: 566px;
+        width: 100%;
+    }
+}
+.block-about-section-2 {
+    .container-about {
+        position: relative;
+        display: inline-block;
+        width: 100%;
+        .bg-under-about {
+            background-color: $color-light-200;
+            position: absolute;
+            bottom: 0px;
+            left: 0px;
+            width: 100%;
+            height: 75%;
+            z-index: 1;
+        }
+        .container-about-inner {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            width: 100%;
+            .box-left-about {
+                width: 25%;
+                position: relative;
+                .box-circle-service {
+                    .box-circle {
+                        background-color: $color-light-900;
+                        right: 30px;
+                        top: 30px;
+                        span {
+                            color: $color-light-0;
+                        }
+                    }
+                }
+            }
+            .box-image-logo-about {
+                width: 75%;
+                .box-image-about {
+                    position: relative;
+                    width: 100%;
+                    img {
+                        display: block;
+                        width: 100%;
+                    }
+                }
+                .box-logo-about {
+                    position: relative;
+                    width: 100%;
+                    padding: 70px 0px;
+                }
+            }
+        }
+    }
+}
+.block-corporation-about {
+    padding-bottom: 150px;
+    border-bottom: 1px solid $color-light-300;
+}
+.box-services-about {
+    padding-bottom: 100px;
+}
+.box-quote-line {
+    position: relative;
+    padding-left: 30px;
+    &::before {
+        content: "";
+        width: 43px;
+        height: 88px;
+        background: url(../../imgs/page/about-1/quote-line.png) no-repeat center;
+        position: absolute;
+        top: 0;
+        left: -40px;
+    }
+}
+.box-customer-love-about {
+    padding-top: 140px;
+}

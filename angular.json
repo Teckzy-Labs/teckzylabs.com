@@ -20,22 +20,47 @@
             "outputPath": "dist/teckzy-lab-web",
             "index": "src/index.html",
             "browser": "src/main.ts",
-            "polyfills": [
-              "zone.js"
-            ],
+            "polyfills": ["zone.js"],
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },
+              "src/assets/imgs"
             ],
             "styles": [
-              "src/styles.scss"
+             
+              
+              "src/styles.scss"],
+
+            "scripts": [
+              "src/assets/js/vendors/jquery-3.7.0.min.js",
+              "src/assets/js/vendors/bootstrap.bundle.min.js",
+
+              "src/assets/js/vendors/gsap/3.12.0/gsap.min.js",
+              "src/assets/js/vendors/gsap/3.12.0/ScrollTrigger.min.js",
+              "src/assets/js/vendors/gsap/3.12.0/ScrollToPlugin.min.js",
+
+              "src/assets/js/vendors/isotope.js",
+              "src/assets/js/vendors/swiper-bundle.min.js",
+              "src/assets/js/vendors/slick.js",
+              "src/assets/js/vendors/magnific-popup.js",
+              "src/assets/js/vendors/creative-gallery.js",
+              "src/assets/js/vendors/jquery.lettering.js",
+              "src/assets/js/vendors/perfect-scrollbar.min.js",
+              "src/assets/js/vendors/jquery.lazyload.min.js",
+              "src/assets/js/vendors/smooth-scrollbar.js",
+              
+              
+              "src/assets/js/main.js",
+              "src/assets/js/swiper-slider-config.js",
+              "src/assets/js/custom.js"
             ],
-            "scripts": [],
+
             "server": "src/main.server.ts",
+            "outputHashing": "all",
             "prerender": true,
             "ssr": {
               "entry": "server.ts"
@@ -60,7 +85,8 @@
             "development": {
               "optimization": false,
               "extractLicenses": false,
-              "sourceMap": true
+              "sourceMap": true,
+              "outputHashing": "all"
             }
           },
           "defaultConfiguration": "production"
@@ -83,10 +109,7 @@
         "test": {
           "builder": "@angular-devkit/build-angular:karma",
           "options": {
-            "polyfills": [
-              "zone.js",
-              "zone.js/testing"
-            ],
+            "polyfills": ["zone.js", "zone.js/testing"],
             "tsConfig": "tsconfig.spec.json",
             "inlineStyleLanguage": "scss",
             "assets": [
@@ -95,13 +118,14 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.scss"
-            ],
+            "styles": ["src/styles.scss"],
             "scripts": []
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "b40582a0-88cf-42af-8ea4-c41ca309d5ae"
   }
 }

@@ -1,0 +1,65 @@
+.banner-general-2 {
+    padding-top: 80px;
+}
+.container-portfolio {
+    display: flex;
+    width: 100%;
+    position: relative;
+}
+.text-portfolio-1 {
+    padding: 98px 0px 98px 200px;
+    max-width: 831px;
+}
+.text-portfolio-2 {
+    padding: 98px 150px 98px 0px;
+    max-width: 871px;
+}
+.container-portfolio-1 {
+    width: 50%;
+    padding-right: 30px;
+    img {
+        max-width: 786px;
+        width: 100%;
+    }
+}
+.container-portfolio-2 {
+    width: 50%;
+    padding-left: 30px;
+    img {
+        max-width: 786px;
+        width: 100%;
+    }
+}
+.text-banner-portfolio-5 {
+    position: absolute;
+    top: 40%;
+    margin: auto;
+    left: 0px;
+    right: 0px;
+    text-align: center;
+    z-index: 3;
+    transform: translateY(-40%);
+    max-width: 1570px;
+    .text-portfolio-5-1, .text-portfolio-5-2 {
+        display: block;
+        text-align: left;
+    }
+    .text-portfolio-5-1 {
+        margin-bottom: 36px;
+        padding-left: 200px;
+    }
+    .text-portfolio-5-2 {
+        text-align: right;
+    }
+}
+.box-content-portfolio {
+    overflow: hidden;
+    .row {
+        margin-left: -40px;
+        margin-right: -40px;
+        .col-lg-6 {
+            padding-left: 40px;
+            padding-right: 40px;
+        }
+    }
+}

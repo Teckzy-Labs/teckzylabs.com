@@ -1,0 +1,189 @@
+.section-our-features {
+    background-color: $color-light-100;
+    padding: 84px 0px;
+}
+.dark-mode {
+    .section-our-features {
+        background-color: $color-dark-100;
+    }
+}
+.section-we-work {
+    background: url(../../imgs/page/homepage6/bg-work.png) no-repeat top 37px left 40px;
+    position: relative;
+    &::before {
+        content: "";
+        position: absolute;
+        bottom: 50px;
+        right: 53px;
+        height: 129px;
+        width: 129px;
+        background: url(../../imgs/page/homepage6/bg-work2.png) no-repeat center;
+    }
+    .box-logo {
+        padding: 37px 50px;
+        margin-bottom: 19px;
+        background-color: $color-white;
+        img {
+            height: 36px;
+        }
+    }
+    .box-list-logos {
+        padding-left: 150px;
+    }
+}
+.section-numbers {
+    background-color: $color-brand-2;
+    padding: 43px 0px;
+}
+.section-discover-product {
+    padding: 152px 0px 50px 0px;
+}
+.section-all-in-one {
+    padding: 155px 0px;
+}
+.title-marketing {
+    margin-top: 11px;
+    margin-bottom: 16px;
+}
+.list-marketing {
+    .item-marketing {
+        width: 100%;
+    }
+}
+.box-imgs-digital {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    padding-top: 70px;
+    padding-left: 140px;
+    padding-bottom: 120px;
+    background: url(../../imgs/page/homepage6/bg-marketing.png) no-repeat center;
+    background-size: cover;
+    .box-circle-customer {
+        top: 65%;
+        left: 50px;
+        position: absolute;
+        .box-circle {
+            top: auto;
+            right: auto;
+            left: 0px;
+        }
+    }
+}
+.img-lg {
+    max-width: 603px;
+    position: relative;
+    border-radius: 40px;
+    border: 5px solid $color-white;
+    box-shadow: $box-shadow-2;
+    overflow: hidden;
+    img {
+        display: block;
+    }
+}
+.img-sm {
+    max-width: 223px;
+    position: absolute;
+    top: -20px;
+    left: 0px;
+    border-radius: 25px;
+    border: 3px solid $color-white;
+    box-shadow: $box-shadow-7;
+    overflow: hidden;
+    img {
+        display: block;
+    }
+}
+.img-xs {
+    max-width: 100px;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    border-radius: 17px;
+    border: 2px solid $color-white;
+    box-shadow: $box-shadow-8;
+    overflow: hidden;
+    img {
+        display: block;
+    }
+}
+.section-digital-marketing {
+    padding-top: 100px;
+    padding-bottom: 140px;
+}
+.section-we-work {
+    padding: 170px 0px 122px 0px;
+    background-color: $color-light-100;
+}
+.banner-mode-5 {
+    padding-top: 80px;
+}
+.banner-homepage6 {
+    background-color: $color-light-900;
+    background: url(../../imgs/page/homepage6/bg-banner.png) no-repeat top center;
+    background-size: cover;
+    position: relative;
+    &::before {
+        content: "";
+        position: absolute;
+        bottom: 40px;
+        left: 45px;
+        height: 100px;
+        width: 100px;
+        z-index: 1;
+        background: url(../../imgs/page/homepage6/bg-icon-banner.png) no-repeat center;
+    }
+    .container {
+        position: relative;
+        z-index: 2;
+    }
+    .box-content-banner {
+        padding: 107px 0px 0px 0px;
+        z-index: 2;
+    }
+    .banner-left {
+        max-width: 854px;
+        padding-top: 50px;
+        h2 {
+            img {
+                border-radius: 46px;
+                margin-right: 15px;
+            }
+        }
+        .box-joined {
+            border-radius: 300px;
+            background-color: $color-dark-100;
+            padding: 10px 20px 10px 10px;
+            max-width: 395px;
+            width: 100%;
+            margin-bottom: 80px;
+        }
+    }
+    .banner-right {
+        position: relative;
+        &::after {
+            content: "";
+            position: absolute;
+            top: 20px;
+            right: -60px;
+            height: 185px;
+            width: 185px;
+            background: url(../../imgs/page/homepage6/bg-icon-banner2.png) no-repeat center;
+            z-index: 3;
+        }
+        img {
+            display: block;
+            border-radius: 500px 500px 0 0;
+        }
+    }
+}
+.text-lg-brand-1 {
+    color: $color-brand-1;
+    font-family: $font-text;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 23px;
+    letter-spacing: 1.44px;
+    text-transform: uppercase;
+}

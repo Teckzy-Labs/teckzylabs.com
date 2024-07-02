@@ -1,0 +1,36 @@
+.link-icon {
+    display: inline-block;
+    background: url(../../imgs/page/homepage1/star.png) no-repeat left center;
+    padding: 0px 0px 0px 57px;
+    &:hover {
+        text-decoration: underline;
+        color: $color-brand-1;
+        * {
+            color: $color-brand-1;
+        }
+    }
+}
+.section-section1-portfolio-8 {
+    .link-icon {
+        margin-bottom: 60px;
+        padding-right: 90px;
+    }
+    .box-text-stroke {
+        padding-top: 50px;
+        padding-bottom: 160px;
+        .box-text-stroke-inner {
+            display: flex;
+            position: relative;
+            left: -580px;
+            img {
+                margin: auto 100px;
+            }
+        }
+    }
+    .box-text-stroke .text-1 {
+        left: 0px;
+    }
+    .box-text-stroke .text-2 {
+        right: 0px;
+    }
+}

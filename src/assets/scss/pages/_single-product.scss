@@ -1,0 +1,197 @@
+.section-related-product {
+    padding: 155px 0px 95px 0px;
+    .box-button-slider-top {
+        height: 63px;
+    }
+}
+.section-breadcrumd {
+    margin-top: 80px;
+    .box-breadcrumbs {
+        padding: 26px 0px;
+        border-bottom: 1px solid $color-light-200;
+        margin-bottom: 40px;
+        ul {
+            li {
+                a, span {
+                    color: $color-light-600;
+                    opacity: 1;
+                }
+            }
+        }
+    }
+}
+.content-product {
+    padding-top: 67px;
+    padding-bottom: 100px;
+    h1, h2, h3, h4 {
+        margin-bottom: 29px;
+    }
+    h5, h6 {
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: 18px;
+        line-height: 30px;
+        font-family: $font-text;
+        font-weight: 400;
+        margin-bottom: 29px;
+    }
+    hr {
+        border-bottom: 1px solid $color-light-200;
+        margin-bottom: 25px;
+    }
+    ul {
+        list-style: disc;
+        padding-left: 20px;
+        li {
+            font-size: 18px;
+            line-height: 30px;
+            font-family: $font-text;
+            font-weight: 400;
+        }
+    }
+}
+.list-dot {
+    list-style: disc;
+    padding-left: 20px;
+    li {
+        font-size: 16px;
+        line-height: 28px;
+        font-family: $font-text;
+        font-weight: 400;
+        color: $color-light-600;
+    }
+}
+.box-overview {
+    padding: 25px 41px;
+    border: 1px solid $color-light-200;
+    border-radius: 16px;
+    .head-overview {
+        border-bottom: 1px solid $color-light-200;
+        padding: 8px 0px 17px 0px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 30px;
+    }
+}
+.item-date-created {
+    margin-bottom: 22px;
+}
+.date-icon {
+    display: inline-block;
+    padding: 0px 0px 0px 20px;
+    background: url(../../imgs/page/single-product/calendar.svg) no-repeat left top 6px;
+}
+.item-price-overview {
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .font-lg {
+        line-height: 23px;
+        &.active {
+            font-weight: 700;
+        }
+    }
+}
+.rd-package {
+    float: left;
+    margin: 5px 8px 0px 0px;
+}
+.mb-28 {
+    margin-bottom: 28px;
+}
+.mb-9 {
+    margin-bottom: 9px;
+}
+.mb-12 {
+    margin-bottom: 12px;
+}
+.box-head-single {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.box-buttons-single {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 5px;
+    flex-wrap: wrap;
+    .btn {
+        margin-bottom: 10px;
+    }
+}
+.box-rate-single {
+    margin-bottom: 15px;
+}
+.box-rate-single-rounded {
+    border: 1px solid $color-light-200;
+    border-radius: 20px;
+    padding: 8px 17px;
+    display: flex;
+    align-items: center;
+    span {
+        display: inline-block;
+        margin-left: 5px;
+    }
+    svg {
+        margin-right: 2px;
+    }
+}
+.title-single-product {
+    margin-bottom: 33px;
+}
+.bos-share {
+    display: inline-block;
+    text-align: left;
+    margin-bottom: 15px;
+    .text-share {
+        margin-bottom: 9px;
+        display: block;
+    }
+    .box-socials {
+        .icon-socials {
+            margin-right: 18px;
+            &:last-child {
+                margin-right: 0px;
+            }
+        }
+    }
+}
+.box-banner-product {
+    padding: 22px;
+    border: 1px solid $color-light-200;
+    background-color: $color-light-100;
+    border-radius: 16px;
+
+}
+.box-banner-buttons {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    .btn {
+        margin-left: 6px;
+        margin-right: 6px;
+    }
+}
+.box-button-overview {
+    .btn-black {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px 30px;
+        svg {
+            margin-right: 18px;
+        }
+    }
+}
+.lbl-price {
+    color: $color-brand-2;
+}
+.section-content-product {
+    padding-bottom: 100px;
+}

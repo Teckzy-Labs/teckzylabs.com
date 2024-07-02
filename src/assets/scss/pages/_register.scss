@@ -1,0 +1,62 @@
+.block-register {
+    padding: 80px 0px;
+}
+.block-content-register {
+    background-image: url(../../imgs/page/register/banner.png);
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: contain;
+    min-height: 975px;
+    position: relative;
+    display: flex;
+    margin-bottom: 87px;
+    .text-under-register {
+        position: absolute;
+        bottom: 100px;
+        left: 40px;
+        right: 0px;
+        overflow: hidden;
+    }
+}
+.list-steps {
+    display: flex;
+    margin: 0px -10px;
+    li {
+        width: 33.33%;
+        padding: 0px 10px;
+    a {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            h5 {
+                width: 54px;
+                height: 54px;
+                line-height: 54px;
+                background-color: $color-light-200;
+                border-radius: 50%;
+                text-align: center;
+                color: $color-light-900;
+                margin-right: 15px;
+            }
+            &:hover, &.active {
+                h5 {
+                    color: $color-brand-2;
+                }
+            }
+        }
+    }
+}
+.form-register {
+    .form-group {
+        display: flex;
+        align-items: center;
+        .btn {
+            min-width: 214px;
+            margin-left: 15px;
+        }
+    }
+}
+.cb-agree {
+    float: left;
+    margin: 5px 5px 0px 0px;
+}

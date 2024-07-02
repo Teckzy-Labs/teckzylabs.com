@@ -1,0 +1,105 @@
+//1.FONT
+@import url(https://fonts.bunny.net/css?family=dm-sans:400,500,700|fahkwang:400,500,500i,600,700);
+
+$font-text: 'DM Sans', sans-serif;
+$font-heading: 'Fahkwang', sans-serif;
+$font-3xs: 8px;
+$font-2xs: 10px;
+$font-xs: 12px;
+$font-sm: 14px;
+$font-md: 16px;
+$font-lg: 18px;
+$font-xl: 24px;
+$font-2xl: 28px;
+$font-3xl: 34px;
+
+//2.COLOR
+// New
+$color-light-900: #0C0D0E;
+$color-light-800: #313538;
+$color-light-700: #1E2022;
+$color-light-600: #6C7074;
+$color-light-500: #B7B8B8;
+$color-light-400: #CCD5DE;
+$color-light-300: #CBCFD3;
+$color-light-200: #DCE4EC;
+$color-light-100: #F2F6F9;
+$color-light-0: #FFFFFF;
+
+$color-dark-900: #F1F1F1;
+$color-dark-700: #F2F6F9;
+$color-dark-600: #CBCFD3;
+$color-dark-500: #D9D9D9;
+$color-dark-400: #6C7074;
+$color-dark-300: #393939;
+$color-dark-200: #1A1C1E;
+$color-dark-150: #535455;
+$color-dark-100: #1E2022;
+$color-dark-0: #171819;
+
+$color-success: #6FD2B8;
+$color-danger: #EB6424;
+$color-warning: #FFC805;
+$color-mutted: #E8E9ED;
+$color-info: #5DB7E3;
+$color-brand-1: #3CF2F2;
+$color-brand-2: #014FE5;
+// End New
+
+$color-text: #000;
+$color-white: #ffffff;
+
+//3.Boxshadow
+$box-shadow-1: 0px 10px 42px rgba(1, 9, 20, 0.06);
+$box-shadow-2: 0px 5px 30px rgba(19, 27, 34, 0.12);
+
+// old
+$box-shadow-3: 0px 10px 40px rgba(0, 0, 0, 0.05);
+$box-shadow-4: 0px 24px 128px rgba(0, 0, 0, 0.14);
+$box-shadow-5: 0px 0px 35px rgba(181, 181, 195, 0.15);
+
+$box-shadow-1-1: 14px 14px 36px rgba(153, 153, 153, 0.22);
+$box-shadow-inner: inset 0px 40px 80px #FCFCFC;
+$box-shadow-6: 0px 4px 4px rgba(0, 0, 0, 0.25);
+$box-shadow-7: 0px 3.13202px 18.79214px 0px rgba(19, 27, 34, 0.12);
+$box-shadow-8: 0px 2.1097px 12.65823px 0px rgba(19, 27, 34, 0.12);
+
+//5. Background
+// New
+$background-white: #ffffff;
+$background-bg-1: #014FE5;
+$background-bg-2: #1C68FB;
+$background-bg-blur: rgba(1, 79, 299, 0.8);
+$background-bg-3: #F9F9F9;
+$background-bg-4: #B1FFFF;
+$background-bg-5: #C3EAA5;
+$background-bg-6: #80C2FF;
+$background-bg-7: #FFDF6D;
+$background-bg-8: #E5AFFF;
+$background-bg-9: #035050;
+$background-bg-10: #FFF4BD;
+$background-bg-11: #D2E9DE;
+$background-bg-12: #F3E1D7;
+$background-bg-13: #2E3032;
+$background-bg-14: #1560EF;
+$background-bg-15: #38BD6D;
+
+$background-bg-10-dark: #403c27;
+$background-bg-11-dark: #374a41;
+$background-bg-12-dark: #6c5d54;
+
+// End new
+// 6. text-shadow
+$text-shadow: 0px 4px 4px rgba(0,0,0,0.25);
+
+// 7. breakpoints
+$grid-breakpoints: ( xs: 0,
+xxsm: 350px,
+xssm: 450px,
+xsm: 500px,
+sm: 576px,
+smd: 650px,
+md: 768px,
+lg: 992px,
+xl: 1200px,
+xxl: 1400px);

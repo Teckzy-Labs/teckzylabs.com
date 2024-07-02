@@ -1,0 +1,51 @@
+.block-service-section-1 {
+    padding: 80px 0px 0px 0px;
+}
+.box-service-section-1 {
+    background: url(../../imgs/page/service1/banner.png) no-repeat right center;
+    background-size: contain;
+    min-height: 1080px;
+    padding-bottom: 40px;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    .box-info-service1 {
+        padding: 0px 0px;
+    }
+}
+.list-col-3 {
+    display: flex;
+    margin: 0px -10px;
+    max-width: 550px;
+    li {
+        width: 33.33%;
+        padding: 0px 10px 0px 33px;
+        background: url(../../imgs/page/service1/icon-list.svg) no-repeat left center;
+    }
+} 
+.box-button-slider-top {
+    position: relative;
+    bottom: auto;
+    height: 85px;
+    .swiper-button-prev-style1 {
+        top: 0px;
+    }
+    .swiper-button-next-style1 {
+        top: 0px;
+    }
+}
+.box-services-4 {
+    padding: 120px 0px 0px 0px;
+}
+.box-service-section-2 {
+    padding: 150px 0px;
+}
+.list-features {
+    li {
+        list-style: none;
+        margin-bottom: 80px;
+        &:last-child {
+            margin-bottom: 0px;
+        }
+    }
+}

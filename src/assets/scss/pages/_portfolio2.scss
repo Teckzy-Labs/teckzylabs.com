@@ -1,0 +1,59 @@
+.banner-general {
+    padding: 80px 0px 60px 0px;
+}
+.box-banner-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    h1 {
+        margin-right: 50px;
+    }
+}
+.box-info-banner {
+    padding-left: 50px;
+    padding-bottom: 50px;
+}
+.box-info-banner-top {
+    margin-bottom: 40px;
+}
+.box-recent-work-portfolio {
+    background-image: none;
+    padding-top: 0px;
+    display: inline-block;
+    width: 100%;
+}
+.box-slide-portfolio {
+    position: relative;
+    overflow: hidden;
+    margin-top: 70px;
+    .box-swiper {
+        .swiper-slide {
+            max-width: 354px;
+            width: 100% !important;
+            .cardRecent {
+                .cardImage {
+                    height: 561px;
+                    overflow: hidden;
+                    border-radius: 120px;
+                    img {
+                        height: auto;
+                        min-height: 100%;
+                        max-width: 100%;
+                        min-width: 100%;
+                    }
+                }
+                .cardInfo {
+                    display: none;
+                }
+            }
+        }
+        .swiper-slide-prev {
+            max-width: 738px;
+            .cardRecent {
+                .cardInfo {
+                    display: block;
+                }
+            }
+        }
+    }
+}

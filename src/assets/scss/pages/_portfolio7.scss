@@ -1,0 +1,24 @@
+.box-content-portfolio-2 {
+    padding: 50px 0px 50px 0px;
+    position: relative;
+    min-height: 1700px;
+    background: url(../../imgs/page/portfolio7/bg.png) no-repeat center bottom;
+    background-size: contain;
+}
+.bg-line-dots {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><line x1='0.5' y1='0.5' x2='5.5' y2='0.5' style='stroke:rgb(0,0,0);stroke-width:1'/><line x1='200.5' y1='0.5' x2='195.5' y2='0.5' style='stroke:rgb(0,0,0);stroke-width:1'/><line x1='0.5' y1='0.5' x2='0.5' y2='5.5' style='stroke:rgb(0,0,0);stroke-width:1'/><line x1='0.5' y1='200.5' x2='0.5' y2='195.5' style='stroke:rgb(0,0,0);stroke-width:1'/></svg>"), linear-gradient(to right, #F2F6F9 1px, transparent 0, transparent 100px), linear-gradient(to bottom, #F2F6F9 1px, transparent 0, transparent 100px);
+    background-color: transparent;
+    background-size: 100px 100px;
+    background-repeat: repeat;
+}
+.dark-mode {
+    .bg-line-dots {
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><line x1='0.5' y1='0.5' x2='5.5' y2='0.5' style='stroke:rgb(255,255,255);stroke-width:1'/><line x1='200.5' y1='0.5' x2='195.5' y2='0.5' style='stroke:rgb(255,255,255);stroke-width:1'/><line x1='0.5' y1='0.5' x2='0.5' y2='5.5' style='stroke:rgb(255,255,255);stroke-width:1'/><line x1='0.5' y1='200.5' x2='0.5' y2='195.5' style='stroke:rgb(255,255,255);stroke-width:1'/></svg>"), linear-gradient(to right, #1E2022 1px, transparent 0, transparent 100px), linear-gradient(to bottom, #1E2022 1px, transparent 0, transparent 100px);
+    }
+}
+.banner-general.bg-line-dots {
+    border-bottom: 1px solid #535455;
+}

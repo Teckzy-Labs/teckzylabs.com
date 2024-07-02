@@ -1,0 +1,226 @@
+.footer {
+    background-color: $color-light-0;
+    padding-top: 110px;
+    .logo-footer {
+        position: relative;
+        top: -80px;
+        margin-bottom: -20px;
+    }
+    .menu-footer {
+        display: flex;
+        margin: 18px -10px 0px -10px;
+        flex-wrap: wrap;
+        li {
+            list-style: none;
+            margin-bottom: 2px;
+            width: 50%;
+            padding: 0px 10px;
+            a {
+                color: $color-light-900;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 30px;
+                text-decoration: none;
+                display: block;
+                padding: 0px 0px 0px 0px;
+                transition-duration: 0.2s;
+                letter-spacing: 0.3px;
+                &:hover {
+                    transition-duration: 0.2s;
+                    padding-left: 2px;
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+    img.snow-footer {
+        position: absolute;
+        top: 80px;
+        right: 10%;
+    }
+    &.footer-2 {
+        padding-top: 50px;
+        .color-900 {
+            color: $color-dark-900 !important;
+        }
+        .menu-footer li a {
+            color: $color-dark-900;
+        }
+    }
+}
+.footer-bottom {
+    padding: 0px 0px 30px 0px;
+}
+.menu-bottom {
+    display: inline-block;
+    li {
+        display: inline-block;
+        color: $color-white;
+        padding: 0px 30px;
+        a {
+            color: $color-light-900;
+            font-size: 18px;
+            line-height: 30px;
+            &:hover {
+                color: $color-success;
+            }
+        }
+        &:last-child {
+            padding-right: 0px;
+        }
+        &:first-child {
+            padding-left: 0px;
+        }
+    }
+}
+
+#scrollUp {
+	width: 72px;
+    height: 72px;
+    right: 20px;
+    bottom: 180px;
+    border-radius: 50%;
+    text-align: center;
+    text-decoration: none;
+    overflow: hidden;
+    z-index: 999 !important;
+    border: 0;
+    line-height: 72px;
+    background-color: $color-light-900;
+    transition-duration: 0.2s;
+    img {
+        display: inline-block;
+        vertical-align: middle;
+    }
+    &:hover {
+        transform: translateY(-3px);
+        transition-duration: 0.2s;
+        background-color: $color-light-300;
+    }
+}
+.dark-mode {
+    #scrollUp {
+        background-color: $color-dark-300;
+        &:hover {
+            background-color: $color-dark-200;
+        }
+    }
+}
+
+footer a {
+    text-decoration: none;
+}
+.icon-socials {
+    display: inline-block;
+    margin-right: 40px;
+    height: 22px;
+    width: 22px;
+    line-height: 22px;
+    transition-duration: 0.2s;
+    vertical-align: middle;
+    &:last-child {
+        margin-right: 0px;
+    }
+    &.icon-facebook {
+        background: url(../../imgs/template/icons/facebook.png) no-repeat center;
+        transition-duration: 0.2s;
+        &:hover {
+            background: url(../../imgs/template/icons/facebook.png) no-repeat center;
+            transition-duration: 0.2s;
+            background-color: rgb(255 255 255 / 20%);
+        }
+    }
+    &.icon-dribbble {
+        background: url(../../imgs/template/icons/dribbble.png) no-repeat center;
+        transition-duration: 0.2s;
+        &:hover {
+            background: url(../../imgs/template/icons/dribbble.png) no-repeat center;
+            transition-duration: 0.2s;
+            background-color: rgb(255 255 255 / 20%);
+        }
+    }
+    &.icon-instagram {
+        background: url(../../imgs/template/icons/instagram.png) no-repeat center;
+        transition-duration: 0.2s;
+        &:hover {
+            background: url(../../imgs/template/icons/instagram.png) no-repeat center;
+            transition-duration: 0.2s;
+            background-color: rgb(255 255 255 / 20%);
+        }
+    }
+    &.icon-linkedin {
+        background: url(../../imgs/template/icons/linkedin.png) no-repeat center;
+        transition-duration: 0.2s;
+        &:hover {
+            background: url(../../imgs/template/icons/linkedin.png) no-repeat center;
+            transition-duration: 0.2s;
+            background-color: rgb(255 255 255 / 20%);
+        }
+    }
+    &:hover {
+        transform: translateY(-3px);
+        transition-duration: 0.2s;
+    }
+}
+.footer-2 {
+    .icon-socials {
+        &.icon-facebook {
+            background: url(../../imgs/template/icons/facebook-w.png) no-repeat center;
+            &:hover {
+                background: url(../../imgs/template/icons/facebook-w.png) no-repeat center;
+            }
+        }
+        &.icon-dribbble {
+            background: url(../../imgs/template/icons/dribbble-w.png) no-repeat center;
+            &:hover {
+                background: url(../../imgs/template/icons/dribbble-w.png) no-repeat center;
+            }
+        }
+        &.icon-instagram {
+            background: url(../../imgs/template/icons/instagram-w.png) no-repeat center;
+            &:hover {
+                background: url(../../imgs/template/icons/instagram-w.png) no-repeat center;
+            }
+        }
+        &.icon-linkedin {
+            background: url(../../imgs/template/icons/linkedin-w.png) no-repeat center;
+            &:hover {
+                background: url(../../imgs/template/icons/linkedin-w.png) no-repeat center;
+            }
+        }
+    }
+}
+.dark-mode {
+    .is-mode {
+        .icon-socials {
+            &.icon-facebook {
+                background: url(../../imgs/template/icons/facebook-w.png) no-repeat center;
+                &:hover {
+                    background: url(../../imgs/template/icons/facebook-w.png) no-repeat center;
+                }
+            }
+            &.icon-dribbble {
+                background: url(../../imgs/template/icons/dribbble-w.png) no-repeat center;
+                &:hover {
+                    background: url(../../imgs/template/icons/dribbble-w.png) no-repeat center;
+                }
+            }
+            &.icon-instagram {
+                background: url(../../imgs/template/icons/instagram-w.png) no-repeat center;
+                &:hover {
+                    background: url(../../imgs/template/icons/instagram-w.png) no-repeat center;
+                }
+            }
+            &.icon-linkedin {
+                background: url(../../imgs/template/icons/linkedin-w.png) no-repeat center;
+                &:hover {
+                    background: url(../../imgs/template/icons/linkedin-w.png) no-repeat center;
+                }
+            }
+        }
+    }
+}
+.box-footer-top {
+    padding: 30px 0px 10px 0px;
+    margin-bottom: 0px;
+}

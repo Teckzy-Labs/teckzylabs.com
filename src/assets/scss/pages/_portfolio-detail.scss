@@ -1,0 +1,197 @@
+.img-overview {
+    border-radius: 52px;
+    width: 100%;
+    display: block;
+}
+.list-metas {
+    margin-top: 66px;
+    display: flex;
+    .item-meta {
+        width: 100%;
+        padding-right: 70px;
+        &:last-child {
+            padding-right: 0px;
+        }
+    }
+}
+.box-image-ov {
+    padding-right: 80px;
+}
+.box-button-tags {
+    padding-top: 80px;
+    .btn {
+        margin: 0px 10px 10px 0px;
+    }
+}
+.text-padding-3 {
+    padding: 160px 0px 150px 110px;
+    max-width: 1094px;
+}
+.box-gallery-portfolio {
+    .item-gallery-portfolio {
+        display: flex;
+        .img-gl-sm {
+            width: 41%;
+        }
+        .img-gl-big {
+            width: 59%;
+        }
+        img {
+            border-radius: 120px;
+            margin-right: 28px;
+            margin-bottom: 28px;
+            &:last-child {
+                margin-right: 0px;
+            }
+        }
+    }
+}
+.box-text-padding-right {
+    text-align: right;
+    p {
+        max-width: 994px;
+        margin-right: 120px;
+        text-align: left;
+        padding: 160px 0px 150px 0px;
+        display: inline-block;
+    }
+}
+.section-banner-portfolio-detail {
+    .title-banener {
+        margin-bottom: 36px;
+    }
+    .box-breadcrumbs {
+        margin: 0px 0px 23px 0px;
+    }
+    .box-breadcrumbs ul li a {
+        color: $color-light-0;
+    }
+    .banner-general {
+        background-image: url(../../imgs/page/portfolio-detail/banner.png);
+        background-position: top center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: relative;
+        &::before {
+            content: "";
+            height: 100%;
+            width: 100%;
+            background-image: url(../../imgs/page/portfolio-detail/bg-banner.png);
+            background-position: top center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: absolute;
+            top: 0px;
+            z-index: 1;
+            left: 0px;
+        }
+        .container {
+            position: relative;
+            z-index: 2;
+        }
+        .box-button-scroll {
+            height: 285px;
+            position: relative;
+        }
+    }
+}
+.block-overview-deail {
+    padding: 159px 0px;
+}
+
+// Detail 2
+.section-banner-portfolio-detail-2 {
+    .banner-general {
+        padding-top: 164px;
+        padding-bottom: 0px;
+    }
+    .title-banner {
+        margin-bottom: 36px;
+    }
+    .box-breadcrumbs {
+        margin-bottom: 23px;
+    }
+}
+.box-image-banner-detail-2 {
+    margin-top: 115px;
+}
+.box-image-banner-detail-3 {
+    position: relative;
+}
+.right-portfolio-detail {
+    padding-top: 94px;
+}
+
+// Detail 3
+.list-images {
+    padding-top: 137px;
+    img {
+        width: 100%;
+        border-radius: 120px;
+        margin-bottom: 80px;
+        &:last-child {
+            margin-bottom: 0px;
+        }
+    }
+}
+.block-brand-deail {
+    padding-top: 143px;
+}
+
+// Detail 4
+.section-banner-portfolio-detail-4 {
+    .banner-general-2 {
+        display: flex;
+        align-items: center;
+        .banner-left {
+            width: 50%;
+            padding-right: 50px;
+        }
+        .banner-right {
+            width: 50%;
+            background-image: url(../../imgs/page/portfolio-detail4/banner.png);
+            background-repeat: no-repeat;
+            background-position: top left;
+            background-size: cover;
+            height: 1028px;
+        }
+    }
+}
+.section.section-overview-portfolio-detail-4 {
+    padding-top: 103px;
+}
+.box-slide-images {
+    padding: 163px 0px;
+    .swiper-container {
+        padding-right: 100px;
+    }
+    .swiper-slide {
+        img {
+            width: 100%;
+        }
+    }
+}
+
+// Detail 5
+.section-2-portfolio-detail-5 {
+    padding: 145px 0px 50px 0px;
+}
+.box-gallery-5 {
+    margin-bottom: 80px;
+    .inner-gallery {
+        display: flex;
+        position: relative;
+        left: -150px;
+        right: -300px;
+        img {
+            margin-right: 80px;
+        }
+    }
+}
+.box-overview-5 {
+    padding-left: 98px;
+    padding-bottom: 160px;
+}
+.section-3-portfolio-detail-5 {
+    padding-bottom: 0px;
+}

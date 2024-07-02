@@ -1,0 +1,36 @@
+.page-loader {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    z-index: 99999;
+    display: flex;
+    .page-loader-logo {
+        display: inline;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translateX(-50%) translateY(-50%);
+    }
+}
+
+.bar {
+    width: 10vw;
+    height: 105vh;
+    background: #1a1a1a;
+}
+
+.hide-animation {
+    animation-name: fadeOut;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    animation-fill-mode: forwards;
+  }
+
+  @keyframes fadeOut {
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
+  }
