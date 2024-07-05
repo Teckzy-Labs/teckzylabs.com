@@ -18,6 +18,7 @@ import { CustomerTestionialComponent } from './components/home/customer-testioni
 import { OurTeamComponent } from './components/home/our-team/our-team.component';
 import { NewsSectionComponent } from './components/home/news-section/news-section.component';
 import { SpecialitySectionComponent } from './components/home/speciality-section/speciality-section.component';
+import { ScrollToTopComponent } from './components/scroll-to-top/scroll-to-top.component';
 
 @Component({
   selector: 'app-root',
@@ -37,7 +38,8 @@ import { SpecialitySectionComponent } from './components/home/speciality-section
     CustomerTestionialComponent,
     OurTeamComponent,
     NewsSectionComponent,
-    SpecialitySectionComponent
+    SpecialitySectionComponent,
+    ScrollToTopComponent
   ],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
