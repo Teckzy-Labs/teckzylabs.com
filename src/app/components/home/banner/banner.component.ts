@@ -62,6 +62,7 @@ export class BannerComponent implements AfterViewInit, OnInit {
     if (isPlatformBrowser(this.platformId)) {
       this.gsapAnimationsService.scrollZoomInAnimation();
       this.gsapAnimationsService.scrollZoomOutAnimation();
+      this.gsapAnimationsService.scrollRotateAnimation();
 
     }
   }

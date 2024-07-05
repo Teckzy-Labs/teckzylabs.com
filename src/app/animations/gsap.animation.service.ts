@@ -31,20 +31,49 @@ export class GsapAnimationsService {
   constructor(private rendererFactory: RendererFactory2) {
     this.renderer = this.rendererFactory.createRenderer(null, null);
   }
-
+  numberWithCommas(x: number) {
+    return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
   private animations: gsap.core.Tween[] = [];
   private scrollTriggers: ScrollTrigger[] = [];
   private renderer!: Renderer2;
 
-  animateElements(selector: string, animation: gsap.TweenVars): void {
-    const elements = document.querySelectorAll(selector);
+  animateToElements(
+    selectorOrElement: string | Element,
+    animation: gsap.TweenVars
+  ): void {
+    let elements: NodeListOf<Element>;
+
+    if (typeof selectorOrElement === 'string') {
+      elements = document.querySelectorAll(selectorOrElement);
+    } else {
+      elements = [selectorOrElement] as unknown as NodeListOf<Element>;
+    }
+
     elements.forEach((element) => {
       gsap.to(element, animation);
     });
   }
 
+  animateFromElements(
+    selectorOrElement: string | Element,
+    animation: gsap.TweenVars
+  ): void {
+    let elements: NodeListOf<Element>;
+
+    if (typeof selectorOrElement === 'string') {
+      elements = document.querySelectorAll(selectorOrElement);
+    } else {
+      elements = [selectorOrElement] as unknown as NodeListOf<Element>;
+    }
+
+    elements.forEach((element) => {
+      gsap.from(element, animation);
+    });
+  }
+
   setupScrollAnimations(): void {
-    this.animateElements('.scroll-move-left2', {
+    this.animateToElements('.scroll-move-left2', {
       x: -400,
       duration: 1.5,
       scrollTrigger: {
@@ -54,7 +83,7 @@ export class GsapAnimationsService {
       },
     });
 
-    this.animateElements('.scroll-move-up', {
+    this.animateToElements('.scroll-move-up', {
       y: -400,
       duration: 1.5,
       scrollTrigger: {
@@ -64,7 +93,7 @@ export class GsapAnimationsService {
       },
     });
 
-    this.animateElements('.grow-up', {
+    this.animateToElements('.grow-up', {
       autoAlpha: 1,
       duration: 2,
       scale: 1,
@@ -75,7 +104,7 @@ export class GsapAnimationsService {
       stagger: 0.2,
     });
 
-    this.animateElements('.scroll-zoom-in', {
+    this.animateToElements('.scroll-zoom-in', {
       scrollTrigger: {
         trigger: '.scroll-zoom-in',
         start: 'top 10%',
@@ -84,7 +113,7 @@ export class GsapAnimationsService {
       scale: 1.2,
     });
 
-    this.animateElements('.scroll-zoom-in-2', {
+    this.animateToElements('.scroll-zoom-in-2', {
       scrollTrigger: {
         trigger: '.scroll-zoom-in-2',
         start: 'top 90%',
@@ -397,7 +426,68 @@ export class GsapAnimationsService {
     }
   }
 
-  registerCustomAniation(selector:string,options:any):void{
+  registerCustomAniation(selector: string, options: any): void {}
 
+  btnFilterAnimation() {
+    let btnTags = document.querySelectorAll('.btn-tags.btn-filter');
+    btnTags.forEach((btnTags) => {
+      this.animateFromElements(btnTags, {
+        duration: 2,
+        scale: 0.8,
+        opacity: 0,
+        delay: 0,
+        stagger: 0.2,
+        ease: 'elastic',
+        force3D: true,
+        scrollTrigger: {
+          trigger: btnTags,
+          start: 'top 80%',
+        },
+      });
+    });
   }
+
+  countUpAnimation() {
+    const countItem = document.querySelectorAll('.count');
+    countItem.forEach((countItem) => {
+      gsap.from(countItem, {
+        textContent: 0,
+        duration: 4,
+        ease: 'power1.in',
+        snap: { textContent: 1 },
+        stagger: {
+          onUpdate: () => {
+            countItem.innerHTML = this.numberWithCommas(
+              Math.ceil(countItem.textContent as any)
+            );
+          },
+        },
+        scrollTrigger: {
+          trigger: countItem,
+          start: 'top 90%',
+          end: 'top 5%',
+        },
+      });
+    });
+  }
+
+  textFadeAnimation() {
+    let TextOpacity = gsap.utils.toArray('.text-opacity');
+    TextOpacity.forEach((txtOpacity: any) => {
+      var spanOpacity = txtOpacity.querySelectorAll('span');
+      gsap.to(spanOpacity, {
+        scrollTrigger: {
+          trigger: txtOpacity,
+          start: 'top 85%',
+          end: () => `+=${txtOpacity.offsetHeight}`,
+          scrub: 1,
+        },
+        duration: 1,
+        opacity: 1,
+        stagger: 0.5,
+        ease: 'none',
+      });
+    });
+  }
+  //CountUp
 }

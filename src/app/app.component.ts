@@ -10,6 +10,14 @@ import { HomeAniationService } from './animations/home-v1/home-animation.service
 import { JscdService } from './utils/jscd.service';
 import { ServiceSectionComponent } from './components/home/service-section/service-section.component';
 import { LogoTrainComponent } from './components/home/logo-train/logo-train.component';
+import { RecentWorkComponent } from './components/home/recent-work/recent-work.component';
+import { FancyCountComponent } from './components/home/fancy-count/fancy-count.component';
+import { SelectedProjectComponent } from './components/home/selected-project/selected-project.component';
+import { FaqSectionComponent } from './components/home/faq-section/faq-section.component';
+import { CustomerTestionialComponent } from './components/customer-testionial/customer-testionial.component';
+import { OurTeamComponent } from './components/home/our-team/our-team.component';
+import { NewsSectionComponent } from './components/home/news-section/news-section.component';
+import { SpecialitySectionComponent } from './components/home/speciality-section/speciality-section.component';
 
 @Component({
   selector: 'app-root',
@@ -21,7 +29,15 @@ import { LogoTrainComponent } from './components/home/logo-train/logo-train.comp
     HeaderComponent,
     FooterComponent,
     ServiceSectionComponent,
-    LogoTrainComponent
+    LogoTrainComponent,
+    RecentWorkComponent,
+    FancyCountComponent,
+    SelectedProjectComponent,
+    FaqSectionComponent,
+    CustomerTestionialComponent,
+    OurTeamComponent,
+    NewsSectionComponent,
+    SpecialitySectionComponent
   ],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',

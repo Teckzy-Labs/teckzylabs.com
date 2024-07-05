@@ -170,19 +170,19 @@
 //     });
 
 //     //Fillter
-//     $(".btn-filter").on("click", function (e) {
-//         e.preventDefault();
-//         $(".btn-filter").removeClass("active");
-//         var class_filter = $(this).data("filter");
-//         if (class_filter == "*") {
-//             $(".filter-item").show();
-//         } else {
-//             $(".filter-item").hide();
-//             $(class_filter).show();
-//         }
-//         $(this).addClass("active");
-//         $(".masonry-container").masonry();
-//     });
+    $(".btn-filter").on("click", function (e) {
+        e.preventDefault();
+        $(".btn-filter").removeClass("active");
+        var class_filter = $(this).data("filter");
+        if (class_filter == "*") {
+            $(".filter-item").show();
+        } else {
+            $(".filter-item").hide();
+            $(class_filter).show();
+        }
+        $(this).addClass("active");
+        $(".masonry-container").masonry();
+    });
 
 //     if ($(".section-banner-portfolio-detail-4").length > 0) {
 //         var leftPos = 0;
