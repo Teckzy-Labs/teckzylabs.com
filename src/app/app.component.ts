@@ -14,7 +14,7 @@ import { RecentWorkComponent } from './components/home/recent-work/recent-work.c
 import { FancyCountComponent } from './components/home/fancy-count/fancy-count.component';
 import { SelectedProjectComponent } from './components/home/selected-project/selected-project.component';
 import { FaqSectionComponent } from './components/home/faq-section/faq-section.component';
-import { CustomerTestionialComponent } from './components/customer-testionial/customer-testionial.component';
+import { CustomerTestionialComponent } from './components/home/customer-testionial/customer-testionial.component';
 import { OurTeamComponent } from './components/home/our-team/our-team.component';
 import { NewsSectionComponent } from './components/home/news-section/news-section.component';
 import { SpecialitySectionComponent } from './components/home/speciality-section/speciality-section.component';

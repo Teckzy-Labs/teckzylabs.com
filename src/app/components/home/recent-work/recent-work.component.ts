@@ -8,11 +8,12 @@ import {
 } from '@angular/core';
 import { ScrollReduceBorderRadiusDirective } from '../../../directives/reduce-br.directive';
 import { GsapAnimationsService } from '../../../animations/gsap.animation.service';
+import { TextOpacityDirective } from '../../../directives/text-opacity.directive';
 
 @Component({
   selector: 'app-recent-work',
   standalone: true,
-  imports: [CommonModule, ScrollReduceBorderRadiusDirective],
+  imports: [CommonModule, ScrollReduceBorderRadiusDirective,TextOpacityDirective],
   templateUrl: './recent-work.component.html',
   styleUrl: './recent-work.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
