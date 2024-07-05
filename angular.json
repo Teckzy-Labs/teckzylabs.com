@@ -39,9 +39,7 @@
               "src/assets/js/vendors/jquery-3.7.0.min.js",
               "src/assets/js/vendors/bootstrap.bundle.min.js",
 
-              "src/assets/js/vendors/gsap/3.12.0/gsap.min.js",
-              "src/assets/js/vendors/gsap/3.12.0/ScrollTrigger.min.js",
-              "src/assets/js/vendors/gsap/3.12.0/ScrollToPlugin.min.js",
+       
 
               "src/assets/js/vendors/isotope.js",
               "src/assets/js/vendors/swiper-bundle.min.js",

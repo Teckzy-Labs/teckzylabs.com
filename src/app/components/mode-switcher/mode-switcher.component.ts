@@ -1,5 +1,10 @@
 import { CommonModule } from '@angular/common';
-import { ChangeDetectionStrategy, Component, type OnInit } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  afterNextRender,
+  type OnInit,
+} from '@angular/core';
 
 @Component({
   selector: 'mode-switcher',
@@ -10,8 +15,15 @@ import { ChangeDetectionStrategy, Component, type OnInit } from '@angular/core';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ModeSwitcherComponent implements OnInit {
-  isDarkMode: boolean | undefined;
+  constructor() {
+    afterNextRender(() => {
+      const mode = localStorage.getItem('mode');
 
+      this.isDarkMode = mode === 'dark';
+      this.setDarkModeClass(); // Apply dark mode class initially
+    });
+  }
+  isDarkMode: boolean | undefined;
 
   //   $(".dark-light-mode").on("click", function (e) {
   //     e.preventDefault();
@@ -28,15 +40,13 @@ export class ModeSwitcherComponent implements OnInit {
 
   ngOnInit() {
     // Retrieve mode from localStorage on component initialization
-    const mode = localStorage.getItem('mode');
-    this.isDarkMode = mode === 'dark';
-    this.setDarkModeClass(); // Apply dark mode class initially
   }
 
   toggleDarkMode(event: Event) {
     event.preventDefault();
     this.isDarkMode = !this.isDarkMode;
 
+    if (!localStorage) return;
     if (this.isDarkMode) {
       localStorage.setItem('mode', 'dark');
     } else {

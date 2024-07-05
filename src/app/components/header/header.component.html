@@ -13,7 +13,7 @@
               <li class="has-children" *ngFor="let menu of menus">
                 <a [routerLink]="[menu.link]" [class.active]="menu.active">{{
                   menu.name
-                }}</a>
+                  }}</a>
                 <ul class="sub-menu" *ngIf="menu.children">
                   <li *ngFor="let child of menu.children">
                     <a [routerLink]="[child.link]">{{ child.name }}</a>
@@ -25,17 +25,13 @@
         </div>
       </div>
       <div class="header-account d-flex">
-      <mode-switcher></mode-switcher>
+        <mode-switcher></mode-switcher>
         <a class="menu-mobile" href="#" (click)="toggleMobileMenu()">
           <span class="item-menu">
             <span class="font-lg text-white">{{
               mobileMenuOpen ? "CLOSE" : "MENU"
-            }}</span>
-            <img
-              class="hover-rotate"
-              alt="neuron"
-              src="assets/imgs/template/icons/menu1.svg"
-            />
+              }}</span>
+            <img class="hover-rotate" alt="neuron" src="assets/imgs/template/icons/menu1.svg" />
           </span>
         </a>
       </div>
@@ -46,9 +42,7 @@
 <div class="mobile-header-active mobile-header-wrapper-style perfect-scrollbar">
   <div class="mobile-logo">
     <div class="parallax-item">
-      <a [routerLink]="['/']"
-        ><img alt="neuron" src="assets/imgs/template/logo.svg"
-      /></a>
+      <a [routerLink]="['/']"><img alt="neuron" src="assets/imgs/template/logo.svg" /></a>
     </div>
   </div>
   <a class="btn-close hover-rotate" (click)="closeMobileMenu()"></a>
@@ -61,7 +55,7 @@
               <li class="has-children" *ngFor="let menu of menus">
                 <a [routerLink]="[menu.link]" [class.active]="menu.active">{{
                   menu.name
-                }}</a>
+                  }}</a>
                 <ul class="sub-menu" *ngIf="menu.children">
                   <li *ngFor="let child of menu.children">
                     <a [routerLink]="[child.link]">{{ child.name }}</a>
@@ -75,10 +69,6 @@
     </div>
   </div>
   <div class="mobile-snow">
-    <img
-      class="rotate-infinite snow-footer"
-      src="assets/imgs/template/icons/snow-footer.png"
-      alt="neuron"
-    />
+    <img class="rotate-infinite snow-footer" src="assets/imgs/template/icons/snow-footer.png" alt="neuron" />
   </div>
 </div>
