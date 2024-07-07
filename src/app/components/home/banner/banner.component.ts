@@ -22,6 +22,8 @@ import { EaselPlugin } from 'gsap/EaselPlugin';
 import { PixiPlugin } from 'gsap/PixiPlugin';
 import { TextPlugin } from 'gsap/TextPlugin';
 import { GsapAnimationsService } from '../../../animations/gsap.animation.service';
+import { ParallexItemDirective } from '../../../directives/parallex-item.directive';
+import { ScrollReduceBorderRadiusDirective } from '../../../directives/reduce-br.directive';
 
 g2.registerPlugin(
   ScrollTrigger,
@@ -37,7 +39,7 @@ g2.registerPlugin(
 @Component({
   selector: 'app-banner',
   standalone: true,
-  imports: [CommonModule, HorizontalBarComponent],
+  imports: [CommonModule, HorizontalBarComponent, ScrollReduceBorderRadiusDirective, ParallexItemDirective],
   templateUrl: './banner.component.html',
   styleUrl: './banner.component.scss',
   // changeDetection: ChangeDetectionStrategy.OnPush,
@@ -63,7 +65,9 @@ export class BannerComponent implements AfterViewInit, OnInit {
       this.gsapAnimationsService.scrollZoomInAnimation();
       this.gsapAnimationsService.scrollZoomOutAnimation();
       this.gsapAnimationsService.scrollRotateAnimation();
-
+      // this.gsapAnimationsService.move
+      this.gsapAnimationsService.scrollMoveUpAnimation();
+      this.gsapAnimationsService.reduceBorderAnimation()
     }
   }
 }

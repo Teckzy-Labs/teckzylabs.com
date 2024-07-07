@@ -314,42 +314,13 @@
 //         }
 //     }
 
-//     if (isMobile) {
-//         var header = $(".sticky-bar");
-//         var win = $(window);
-//         win.on("scroll", function () {
-//             var scroll = win.scrollTop();
-//             if (scroll < 200) {
-//                 header.removeClass("stick");
-//             } else {
-//                 header.addClass("stick");
-//             }
-//         });
-//     }
 
 
 
 
 
-//     // ================================================================
-//     // Scroll to top
-//     // Requires "GSAP ScrollToPlugin" (https://greensock.com/docs/v2/Plugins/ScrollToPlugin)
-//     // ================================================================
 
-//     $(".scroll-to-top").on("click", function () {
-//         if (!isMobile) {
-//             // Not for mobile devices!
-//             if ($("body").hasClass("alith-smooth-scroll")) {
-//                 var $scrollbar = Scrollbar.init(document.getElementById("scroll-container"));
-//                 gsap.to($scrollbar, { duration: 1.5, scrollTo: { y: 0, autoKill: true }, ease: Expo.easeInOut });
-//             } else {
-//                 $("html,body").animate({ scrollTop: 0 }, 800);
-//             }
-//         } else {
-//             $("html,body").animate({ scrollTop: 0 }, 800);
-//         }
-//         return false;
-//     });
+
 
 //     //LINK HOVER EFFECT
 //     let elements = document.querySelectorAll(".link-effect");

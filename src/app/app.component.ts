@@ -19,6 +19,8 @@ import { OurTeamComponent } from './components/home/our-team/our-team.component'
 import { NewsSectionComponent } from './components/home/news-section/news-section.component';
 import { SpecialitySectionComponent } from './components/home/speciality-section/speciality-section.component';
 import { ScrollToTopComponent } from './components/scroll-to-top/scroll-to-top.component';
+import { GSAPGlobalAnimationService } from './animations/gsap-global.animation.service';
+import { WindowRefService } from './components/services/window.service';
 
 @Component({
   selector: 'app-root',
@@ -41,6 +43,7 @@ import { ScrollToTopComponent } from './components/scroll-to-top/scroll-to-top.c
     SpecialitySectionComponent,
     ScrollToTopComponent
   ],
+  providers:[WindowRefService],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
   encapsulation: ViewEncapsulation.None,
@@ -52,6 +55,7 @@ export class AppComponent implements AfterViewInit {
     @Inject(PLATFORM_ID)
     private platformId: any,
     private gsapAnimationsService: GsapAnimationsService,
+    private gsapGlobalAnimationService:GSAPGlobalAnimationService,
     private gsapHomeAnimation: HomeAniationService,
     private jscd: JscdService
 
@@ -65,6 +69,7 @@ export class AppComponent implements AfterViewInit {
     if (isPlatformBrowser(this.platformId)) {
       this.gsapAnimationService.pageTrasitionAnimation()
       this.gsapHomeAnimation.registerAllHomev1Animations()
+      this.gsapGlobalAnimationService.horizontalRailAnimation()
       this.jscd.onResize();
     }
   }

@@ -2,13 +2,15 @@ import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { ChangeDetectionStrategy, Component, ElementRef, Inject, PLATFORM_ID } from '@angular/core';
 import { GsapAnimationsService } from '../../../animations/gsap.animation.service';
 import { TextOpacityDirective } from '../../../directives/text-opacity.directive';
+import { ParallexItemDirective } from '../../../directives/parallex-item.directive';
 
 @Component({
   selector: 'app-our-team',
   standalone: true,
   imports: [
     CommonModule,
-    TextOpacityDirective
+    TextOpacityDirective,
+    ParallexItemDirective
   ],
   templateUrl: './our-team.component.html',
   styleUrl: './our-team.component.scss',

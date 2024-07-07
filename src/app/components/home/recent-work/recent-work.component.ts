@@ -9,11 +9,19 @@ import {
 import { ScrollReduceBorderRadiusDirective } from '../../../directives/reduce-br.directive';
 import { GsapAnimationsService } from '../../../animations/gsap.animation.service';
 import { TextOpacityDirective } from '../../../directives/text-opacity.directive';
+import { ParallexItemDirective } from '../../../directives/parallex-item.directive';
+import { TextUpDirective } from '../../../directives/text-up.directive.ts.directive';
 
 @Component({
   selector: 'app-recent-work',
   standalone: true,
-  imports: [CommonModule, ScrollReduceBorderRadiusDirective,TextOpacityDirective],
+  imports: [
+    CommonModule,
+    ScrollReduceBorderRadiusDirective,
+    TextOpacityDirective,
+    ParallexItemDirective,
+    TextUpDirective
+  ],
   templateUrl: './recent-work.component.html',
   styleUrl: './recent-work.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -38,6 +46,8 @@ export class RecentWorkComponent {
   setupScrollAnimations(): void {
     if (isPlatformBrowser(this.platformId)) {
       this.gsapAnimationsService.textFadeAnimation();
+      this.gsapAnimationsService.reduceBorderAnimation();
+      this.gsapAnimationsService.textUpAnimation();
     }
   }
 }

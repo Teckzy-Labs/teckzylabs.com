@@ -7,11 +7,12 @@ import {
   PLATFORM_ID,
 } from '@angular/core';
 import { GsapAnimationsService } from '../../../animations/gsap.animation.service';
+import { TextUpDirective } from '../../../directives/text-up.directive.ts.directive';
 
 @Component({
   selector: 'app-fancy-count',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule,TextUpDirective],
   templateUrl: './fancy-count.component.html',
   styleUrl: './fancy-count.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -36,6 +37,7 @@ export class FancyCountComponent {
   setupScrollAnimations(): void {
     if (isPlatformBrowser(this.platformId)) {
       this.gsapAnimationsService.countUpAnimation()
+      this.gsapAnimationsService.textUpAnimation();
     }
   }
 }

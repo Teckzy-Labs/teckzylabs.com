@@ -1,16 +1,28 @@
-import { CommonModule } from '@angular/common';
+import { CommonModule, DOCUMENT, isPlatformBrowser } from '@angular/common';
 import {
   ChangeDetectionStrategy,
   Component,
+  ElementRef,
+  Inject,
+  PLATFORM_ID,
+  Renderer2,
   ViewEncapsulation,
 } from '@angular/core';
 import { Router, RouterModule } from '@angular/router';
 import { ModeSwitcherComponent } from '../mode-switcher/mode-switcher.component';
+import { ParallexItemDirective } from '../../directives/parallex-item.directive';
+import { JscdService } from '../../utils/jscd.service';
+import { ICustomWindow, WindowRefService } from '../services/window.service';
 
 @Component({
   selector: 'app-header',
   standalone: true,
-  imports: [CommonModule, RouterModule, ModeSwitcherComponent],
+  imports: [
+    CommonModule,
+    RouterModule,
+    ModeSwitcherComponent,
+    ParallexItemDirective,
+  ],
   templateUrl: './header.component.html',
   styleUrl: './header.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -18,6 +30,7 @@ import { ModeSwitcherComponent } from '../mode-switcher/mode-switcher.component'
 })
 export class HeaderComponent {
   mobileMenuOpen = false;
+  private _window!: Window;
 
   menus = [
     {
@@ -77,18 +90,6 @@ export class HeaderComponent {
       link: '/contact.html',
     },
   ];
-//     if (isMobile) {
-//         var header = $(".sticky-bar");
-//         var win = $(window);
-//         win.on("scroll", function () {
-//             var scroll = win.scrollTop();
-//             if (scroll < 200) {
-//                 header.removeClass("stick");
-//             } else {
-//                 header.addClass("stick");
-//             }
-//         });
-//     }
 
   toggleMobileMenu() {
     this.mobileMenuOpen = !this.mobileMenuOpen;
@@ -96,5 +97,49 @@ export class HeaderComponent {
   closeMobileMenu() {
     // Implement close logic for mobile menu
     console.log('Closing mobile menu');
+  }
+
+  constructor(
+    private el: ElementRef,
+    @Inject(PLATFORM_ID)
+    private platformId: any,
+    private jscd: JscdService,
+    private windowRef: WindowRefService,
+    private renderer: Renderer2,
+    @Inject(DOCUMENT)
+    private document: any
+  ) {}
+
+  ngOnInit(): void {
+    if (isPlatformBrowser(this.platformId)) {
+    }
+  }
+
+  ngAfterViewInit(): void {
+    this.setupAnimations();
+  }
+
+  setupAnimations(): void {
+    if (isPlatformBrowser(this.platformId)) {
+      this._window = this.windowRef.nativeWindow as Window;
+      const { isMobile } = this.jscd.onResize();
+
+      if (!isMobile) {
+        const header = this.el.nativeElement;
+        // const win = window;
+
+        this.renderer.listen(this._window, 'scroll', () => {
+          const scroll =
+            this._window.pageYOffset || this.document.documentElement.scrollTop;
+
+          if (scroll < 200) {
+            // Fix: Add direct Selector
+            this.renderer.removeClass(header.children[0], 'stick');
+          } else {
+            this.renderer.addClass(header.children[0], 'stick');
+          }
+        });
+      }
+    }
   }
 }

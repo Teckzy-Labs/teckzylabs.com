@@ -1,5 +1,5 @@
 import { Injectable, Renderer2, RendererFactory2 } from '@angular/core';
-import { gsap } from 'gsap';
+import { gsap } from 'gsap/all';
 
 import { CustomEase } from 'gsap/CustomEase';
 
@@ -330,6 +330,7 @@ export class GsapAnimationsService {
   //     });
   //   }
 
+  // With TextUp Directive
   textUpAnimation(): void {
     const revealTexts = document.querySelectorAll('.reveal-text');
     revealTexts.forEach((element) => {
@@ -338,7 +339,7 @@ export class GsapAnimationsService {
         duration: 1,
         y: 0,
         opacity: 1,
-        ease: Power3.easeOut,
+        ease: 'power3.easeOut',
         scrollTrigger: {
           trigger: element,
           start: 'top 80%',
@@ -489,5 +490,24 @@ export class GsapAnimationsService {
       });
     });
   }
+  reduceBorderAnimation() {
+    let reduceBorderRadius = document.querySelectorAll(
+      '.scoll-reduce-border-wraper'
+    );
+
+    reduceBorderRadius.forEach((element) => {
+      this.animateToElements(element, {
+        scrollTrigger: {
+          trigger: element,
+          start: 'top 98%',
+          end: 'top 50%',
+          scrub: 2,
+        },
+        duration: 0,
+        borderRadius: '0',
+      });
+    });
+  }
+
   //CountUp
 }

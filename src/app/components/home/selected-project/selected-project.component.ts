@@ -3,6 +3,7 @@ import { ChangeDetectionStrategy, Component, ElementRef, Inject, PLATFORM_ID } f
 import { GsapAnimationsService } from '../../../animations/gsap.animation.service';
 import { ParallexItemDirective } from '../../../directives/parallex-item.directive';
 import { TextOpacityDirective } from '../../../directives/text-opacity.directive';
+import { ParallexImageDirective } from '../../../directives/parallex-image.directive';
 
 @Component({
   selector: 'app-selected-project',
@@ -10,7 +11,8 @@ import { TextOpacityDirective } from '../../../directives/text-opacity.directive
   imports: [
     CommonModule,
     ParallexItemDirective,
-    TextOpacityDirective
+    TextOpacityDirective,
+    ParallexImageDirective
   ],
   templateUrl: './selected-project.component.html',
   styleUrl: './selected-project.component.scss',
