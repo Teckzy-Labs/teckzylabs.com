@@ -66,7 +66,7 @@ export class ScrollToTopComponent {
   }
   animateElement() {}
   scrollToTop(e:any): void {
-    e.preventDefaut()
+    e.preventDefault()
     let { isMobile } = this.jscd.onResize();
     if (!isMobile) {
       if (document.body.classList.contains('alith-smooth-scroll')) {

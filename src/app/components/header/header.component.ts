@@ -34,69 +34,44 @@ export class HeaderComponent {
 
   menus = [
     {
-      name: 'Homepage',
-      link: '/index.html',
+      name: 'Home',
+      link: '/',
       active: true,
-      children: [
-        { name: 'Homepage 1', link: '/index.html' },
-        { name: 'Homepage 2', link: '/index-2.html' },
-        { name: 'Homepage 3', link: '/index-3.html' },
-        { name: 'Homepage 4', link: '/index-4.html' },
-        { name: 'Homepage 5', link: '/index-5.html' },
-        { name: 'Homepage 6', link: '/index-6.html' },
-      ],
     },
     {
-      name: 'Our Company',
-      link: '#',
+      name: 'About',
+      link: '/about',
+    },
+    {
+      name: 'Services',
+      link: '/services',
       children: [
-        { name: 'About Us', link: '/about-1.html' },
-        { name: 'About Me', link: '/about-2.html' },
-        { name: 'Our Team', link: '/team.html' },
-        { name: 'Our Services', link: '/service-1.html' },
+        { name: 'Web Development', link: '/services' },
+        { name: 'Mobile App Development', link: '/services' },
+        { name: 'Cloud Solutions', link: '/services' },
+        { name: 'UI/UX Design', link: '/services' },
       ],
     },
     {
       name: 'Portfolio',
-      link: '#',
-      children: [
-        { name: 'Portfolio List 1', link: '/portfolio.html' },
-        { name: 'Portfolio List 2', link: '/portfolio-2.html' },
-        // Add more portfolio items as needed
-      ],
+      link: '/portfolio',
     },
     {
       name: 'Blog',
-      link: '/blog.html',
-      children: [
-        { name: 'Blog Archive 1', link: '/blog.html' },
-        { name: 'Blog Archive 2', link: '/blog-2.html' },
-        // Add more blog archive items as needed
-      ],
-    },
-    {
-      name: 'Pages',
-      link: '#',
-      children: [
-        { name: 'Product Single', link: '/single-product.html' },
-        { name: 'Contact', link: '/contact.html' },
-        { name: 'Register', link: '/register.html' },
-        { name: 'Login', link: '/login.html' },
-        { name: 'Coming Soon', link: '/coming-soon.html' },
-      ],
+      link: '/blog',
     },
     {
       name: 'Contact',
-      link: '/contact.html',
+      link: '/contact',
     },
   ];
 
   toggleMobileMenu() {
     this.mobileMenuOpen = !this.mobileMenuOpen;
   }
+  
   closeMobileMenu() {
-    // Implement close logic for mobile menu
-    console.log('Closing mobile menu');
+    this.mobileMenuOpen = false;
   }
 
   constructor(

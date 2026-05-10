@@ -26,26 +26,26 @@
       </div>
       <div class="header-account d-flex">
         <mode-switcher></mode-switcher>
-        <a class="menu-mobile" href="#" (click)="toggleMobileMenu()">
+        <button class="menu-mobile" (click)="toggleMobileMenu()" [class.active]="mobileMenuOpen" style="border: none; background: none; cursor: pointer;">
           <span class="item-menu">
             <span class="font-lg text-white">{{
               mobileMenuOpen ? "CLOSE" : "MENU"
               }}</span>
-            <img class="hover-rotate" alt="neuron" src="assets/imgs/template/icons/menu1.svg" />
+            <img class="hover-rotate" alt="menu icon" src="assets/imgs/template/icons/menu1.svg" />
           </span>
-        </a>
+        </button>
       </div>
     </div>
   </div>
   <span class="comet-horizontal"></span>
 </header>
-<div class="mobile-header-active mobile-header-wrapper-style perfect-scrollbar">
+<div class="mobile-header-active mobile-header-wrapper-style perfect-scrollbar" [class.active]="mobileMenuOpen">
   <div class="mobile-logo">
     <div appParallexItem class="parallax-item">
-      <a [routerLink]="['/']"><img alt="neuron" src="assets/imgs/template/logo.svg" /></a>
+      <a [routerLink]="['/']" (click)="closeMobileMenu()"><img alt="neuron" src="assets/imgs/template/logo.svg" /></a>
     </div>
   </div>
-  <a class="btn-close hover-rotate" (click)="closeMobileMenu()"></a>
+  <button class="btn-close hover-rotate" (click)="closeMobileMenu()" style="border: none; background: none; cursor: pointer;"></button>
   <div class="mobile-header-wrapper-inner">
     <div class="mobile-header-content-area">
       <div class="perfect-scroll">
@@ -53,12 +53,12 @@
           <nav class="mt-15">
             <ul class="mobile-menu font-heading">
               <li class="has-children" *ngFor="let menu of menus">
-                <a [routerLink]="[menu.link]" [class.active]="menu.active">{{
+                <a [routerLink]="[menu.link]" [class.active]="menu.active" (click)="closeMobileMenu()">{{
                   menu.name
                   }}</a>
                 <ul class="sub-menu" *ngIf="menu.children">
                   <li *ngFor="let child of menu.children">
-                    <a [routerLink]="[child.link]">{{ child.name }}</a>
+                    <a [routerLink]="[child.link]" (click)="closeMobileMenu()">{{ child.name }}</a>
                   </li>
                 </ul>
               </li>
