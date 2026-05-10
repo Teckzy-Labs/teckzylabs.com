@@ -1,5 +1,6 @@
 import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { ChangeDetectionStrategy, Component, ElementRef, Inject, PLATFORM_ID } from '@angular/core';
+import { RouterModule } from '@angular/router';
 import { GsapAnimationsService } from '../../../animations/gsap.animation.service';
 import { TextOpacityDirective } from '../../../directives/text-opacity.directive';
 import { ParallexItemDirective } from '../../../directives/parallex-item.directive';
@@ -10,6 +11,7 @@ import { TextUpDirective } from '../../../directives/text-up.directive.ts.direct
   standalone: true,
   imports: [
     CommonModule,
+    RouterModule,
     ParallexItemDirective,
     TextOpacityDirective,
     TextUpDirective
